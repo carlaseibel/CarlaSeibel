@@ -17,7 +17,7 @@ Data & AI leader with 6+ years across data engineering, analytics, BI and GenAI 
 **Ways of working:** Agile (Scrum/Kanban) 
 
 #### 📂 Featured project
-**[E-commerce Data Pipeline](https://github.com/carlaseibel/REPO)**: ingestion → validation with Great Expectations → serving via FastAPI, containerized with Docker, CI/CD on GitHub Actions and deployed on Cloud Run.
+**[E-commerce Data Pipeline]([https://github.com/carlaseibel/REPO](https://github.com/carlaseibel/ecommerce_data_pipeline))**: ingestion → validation with Great Expectations → serving via FastAPI, containerized with Docker, CI/CD on GitHub Actions and deployed on Cloud Run.
 
  [![Linkedin Badge](https://img.shields.io/badge/CarlaSeibel-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&link=https://www.linkedin.com/in/carla-seibel/)](https://www.linkedin.com/in/carla-seibel/)
  [![Gmail Badge](https://img.shields.io/badge/carlaseibel-D14836?style=for-the-badge&logo=gmail&logoColor=white&link=mailto:carlaseibela@gmail.com)](mailto:carlaseibel@gmail.com)
